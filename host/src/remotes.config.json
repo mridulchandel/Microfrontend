@@ -1,0 +1,8 @@
+[
+    {
+        "name": "remote_app",
+        "url": "http://localhost:5001/remoteEntry.js",
+        "module": "App",
+        "route": "/app1"
+    }
+]
